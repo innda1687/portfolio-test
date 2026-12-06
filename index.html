@@ -25,23 +25,23 @@
       <header class="nav">
         <a class="nav__name" href="#top">Diana Luppu</a>
         <nav class="nav__menu" aria-label="Main">
-          <a href="#work">Work</a>
-          <a href="#reviews">Reviews</a>
-          <a href="#about">About</a>
-          <a href="#contact">Contact</a>
+          <a href="#work" data-i18n="navWork">Work</a>
+          <a href="#reviews" data-i18n="navReviews">Reviews</a>
+          <a href="#about" data-i18n="navAbout">About</a>
+          <a href="#contact" data-i18n="navContact">Contact</a>
         </nav>
         <div class="nav__right">
-          <div class="lang" role="group" aria-label="Language">
-            <button type="button" class="lang__btn is-active" data-lang="en">EN</button>
-            <button type="button" class="lang__btn" data-lang="dk">DK</button>
-            <button type="button" class="lang__btn" data-lang="ua">UA</button>
+          <div class="lang" role="group" aria-label="Language" data-i18n-aria="langLabel">
+            <button type="button" class="lang__btn is-active" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" class="lang__btn" data-lang="dk" aria-pressed="false">DK</button>
+            <button type="button" class="lang__btn" data-lang="ua" aria-pressed="false">UA</button>
           </div>
           <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Switch to dark theme" aria-pressed="false">
             <svg class="theme-toggle__moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></svg>
             <svg class="theme-toggle__sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>
           </button>
           <a class="btn btn--sage" href="#contact">
-            Email me <img src="/assets/arrow-light.svg" alt="" width="15" height="15" />
+            <span data-i18n="emailMe">Email me</span> <img src="/assets/arrow-light.svg" alt="" width="15" height="15" />
           </a>
         </div>
       </header>
@@ -50,46 +50,46 @@
         <section class="hero">
           <div class="intro">
             <div class="intro__meta">
-              <img class="intro__portrait" src="/assets/portrait.png" alt="Portrait of Diana Luppu" width="48" height="48" />
-              <p class="mono">Brand &amp; Digital Designer · DENMARK · UKRAINE</p>
+              <img class="intro__portrait" src="/assets/portrait.png" alt="Portrait of Diana Luppu" data-i18n-alt="portraitAlt" width="48" height="48" />
+              <p class="mono" data-i18n="role">Brand &amp; Digital Designer · DENMARK · UKRAINE</p>
             </div>
-            <h1 class="intro__title">
+            <h1 class="intro__title" data-i18n-html="title">
               I make complex<br />
               products look<br />
               <span>clear and sell.</span>
             </h1>
-            <p class="intro__text">
+            <p class="intro__text" data-i18n="intro">
               I work across brand, digital experiences, and campaigns, taking ideas from early concepts to finished
               work. I’ve spent over a decade working with gaming, technology, and SaaS companies, combining visual
               design with systems, code, and new ways of making things.
             </p>
             <div class="intro__ctas">
               <a class="btn btn--dark" href="#contact">
-                Email me <img src="/assets/arrow-white.svg" alt="" width="15" height="15" />
+                <span data-i18n="emailMe">Email me</span> <img src="/assets/arrow-white.svg" alt="" width="15" height="15" />
               </a>
               <a class="btn btn--outline" href="#work">
-                See work <img src="/assets/arrow-dark.svg" alt="" width="15" height="15" />
+                <span data-i18n="seeWork">See work</span> <img src="/assets/arrow-dark.svg" alt="" width="15" height="15" />
               </a>
             </div>
           </div>
 
           <aside class="status card card--sage">
-            <p class="status__label"><span class="status__dot" aria-hidden="true"></span>Available now</p>
-            <h2>Open to<br />new projects</h2>
-            <p class="card__text">Freelance projects or full-time, remote: UX/UI, marketing design, landing pages and ad creatives.</p>
+            <p class="status__label"><span class="status__dot" aria-hidden="true"></span><span data-i18n="statusLabel">Available now</span></p>
+            <h2 data-i18n-html="statusTitle">Open to<br />new projects</h2>
+            <p class="card__text" data-i18n="statusText">Freelance projects or full-time, remote: UX/UI, marketing design, landing pages and ad creatives.</p>
           </aside>
 
           <aside class="experience card card--sand">
-            <p class="mono mono--ink">EXPERIENCE</p>
-            <p class="experience__num">7+ yrs</p>
-            <p class="card__text card__text--ink">
+            <p class="mono mono--ink" data-i18n="expLabel">EXPERIENCE</p>
+            <p class="experience__num" data-i18n="expNum">7+ yrs</p>
+            <p class="card__text card__text--ink" data-i18n="expText">
               60+ case studies, 30+ executive presentations (one for a Big 4 firm) and dozens of landing pages.
             </p>
           </aside>
 
           <div class="toolkit">
-            <p class="mono">TOOLKIT</p>
-            <p class="toolkit__tools">Figma &nbsp;/&nbsp; Photoshop &nbsp;/&nbsp; Illustrator &nbsp;/&nbsp; Adobe CC &nbsp;/&nbsp; AI tools</p>
+            <p class="mono" data-i18n="toolkitLabel">TOOLKIT</p>
+            <p class="toolkit__tools">Figma &nbsp;/&nbsp; Photoshop &nbsp;/&nbsp; Illustrator &nbsp;/&nbsp; Adobe CC &nbsp;/&nbsp; <span data-i18n="toolAi">AI tools</span></p>
             <p class="toolkit__links">
               <a href="https://www.behance.net/" target="_blank" rel="noopener">Behance ↗</a>
               <a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a>
