@@ -68,15 +68,6 @@ h2 {
   justify-content: space-between;
   margin-bottom: 0;
 }
-.nav::after {
-  content: '';
-  position: absolute;
-  left: 0;
-  right: 0;
-  bottom: 18px;
-  height: 1px;
-  background: var(--line);
-}
 .nav__name {
   font-weight: 500;
   font-size: 22px;
@@ -407,7 +398,6 @@ h2 {
 
 /* Dark theme (light theme is the default styles above) */
 [data-theme='dark'] body { background: #263142; }
-[data-theme='dark'] .nav::after { background: rgba(229, 218, 234, 0.18); }
 [data-theme='dark'] .nav__name { color: #fff; }
 [data-theme='dark'] .nav__menu { color: #aab2c0; }
 [data-theme='dark'] .nav__menu a:hover { color: #fff; }
