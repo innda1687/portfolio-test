@@ -239,7 +239,7 @@ h2 {
   color: var(--ink);
 }
 .card__text {
-  white-space: nowrap;
+  text-wrap: pretty;
 }
 
 .status h2 {
@@ -249,13 +249,49 @@ h2 {
   line-height: 39.27px;
   letter-spacing: -1.77px;
 }
-.status__arrow {
+.status__label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 12px 6px 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.7);
+  font-family: var(--mono);
+  font-size: 12px;
+  line-height: 16px;
+  letter-spacing: 0.48px;
+  text-transform: uppercase;
+  color: #2f5d3a;
+}
+.status__dot {
+  position: relative;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2fa34f;
+}
+.status__dot::after {
+  content: '';
   position: absolute;
-  right: 28px;
-  top: 72px;
-  font-size: 36.4px;
-  line-height: 41px;
-  color: var(--accent);
+  inset: 0;
+  border-radius: 50%;
+  background: #2fa34f;
+  animation: status-pulse 2s ease-out infinite;
+}
+@keyframes status-pulse {
+  from {
+    opacity: 0.6;
+    transform: scale(1);
+  }
+  to {
+    opacity: 0;
+    transform: scale(3);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .status__dot::after {
+    animation: none;
+  }
 }
 .status .card__text {
   position: absolute;
