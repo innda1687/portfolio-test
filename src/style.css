@@ -48,7 +48,6 @@ h2 {
   font-family: var(--mono);
   font-size: 12px;
   line-height: 18px;
-  letter-spacing: 0.48px;
   color: var(--muted);
   text-transform: uppercase;
 }
@@ -116,7 +115,6 @@ h2 {
   font-weight: 500;
   font-size: 12px;
   line-height: 12px;
-  letter-spacing: 0.6px;
   padding: 8px 11px;
   border: 0;
   border-radius: 999px;
@@ -197,11 +195,10 @@ h2 {
   font-weight: 500;
   font-size: 73px;
   line-height: 80px;
-  letter-spacing: -3.4px;
   color: var(--ink);
 }
 .intro__title span {
-  color: var(--sage);
+  color: inherit;
 }
 .intro__text {
   margin-top: 28px;
@@ -247,7 +244,6 @@ h2 {
   font-weight: 500;
   font-size: 36.4px;
   line-height: 39.27px;
-  letter-spacing: -1.77px;
 }
 .status__label {
   display: inline-flex;
@@ -259,7 +255,6 @@ h2 {
   font-family: var(--mono);
   font-size: 12px;
   line-height: 16px;
-  letter-spacing: 0.48px;
   text-transform: uppercase;
   color: #2f5d3a;
 }
@@ -305,7 +300,6 @@ h2 {
   font-weight: 500;
   font-size: 78.9px;
   line-height: 83.6px;
-  letter-spacing: -4px;
 }
 .experience .card__text {
   margin-top: 16px;
@@ -331,7 +325,6 @@ h2 {
   font-weight: 500;
   font-size: 15px;
   line-height: 22.5px;
-  letter-spacing: -0.3px;
   color: var(--accent);
 }
 
@@ -353,7 +346,6 @@ h2 {
   .intro__title {
     font-size: 48px;
     line-height: 54px;
-    letter-spacing: -2px;
   }
   .status {
     min-height: 261px;
@@ -404,7 +396,6 @@ h2 {
 [data-theme='dark'] .theme-toggle__sun { display: block; }
 [data-theme='dark'] .intro { background: transparent; }
 [data-theme='dark'] .intro__title { color: #fff; }
-[data-theme='dark'] .intro__title span { color: #dfe9e1; }
 [data-theme='dark'] .intro__text { color: #c9cfda; }
 [data-theme='dark'] .intro .mono { color: #aab2c0; }
 [data-theme='dark'] .btn--dark { background: #dfe9e1; border-color: #dfe9e1; color: #263142; }
