@@ -331,3 +331,50 @@ h2 {
     width: 100%;
   }
 }
+
+/* Theme toggle */
+.theme-toggle {
+  display: grid;
+  place-items: center;
+  width: 38px;
+  height: 38px;
+  padding: 0;
+  margin-right: -8px;
+  border: 1px solid #d3d7dc;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  cursor: pointer;
+}
+.theme-toggle:hover {
+  background: rgba(0, 0, 0, 0.05);
+}
+.theme-toggle__sun {
+  display: none;
+}
+
+/* Dark theme (light theme is the default styles above) */
+[data-theme='dark'] body { background: #263142; }
+[data-theme='dark'] .nav::after { background: rgba(229, 218, 234, 0.18); }
+[data-theme='dark'] .nav__name { color: #fff; }
+[data-theme='dark'] .nav__menu { color: #aab2c0; }
+[data-theme='dark'] .nav__menu a:hover { color: #fff; }
+[data-theme='dark'] .lang { border-color: rgba(255, 255, 255, 0.2); }
+[data-theme='dark'] .lang__btn { color: #aab2c0; }
+[data-theme='dark'] .lang__btn.is-active { background: #e9ebee; color: #1c1d1f; }
+[data-theme='dark'] .theme-toggle { border-color: rgba(255, 255, 255, 0.2); color: #e9ebee; }
+[data-theme='dark'] .theme-toggle:hover { background: rgba(255, 255, 255, 0.08); }
+[data-theme='dark'] .theme-toggle__moon { display: none; }
+[data-theme='dark'] .theme-toggle__sun { display: block; }
+[data-theme='dark'] .intro { background: transparent; }
+[data-theme='dark'] .intro__title { color: #fff; }
+[data-theme='dark'] .intro__title span { color: #dfe9e1; }
+[data-theme='dark'] .intro__text { color: #c9cfda; }
+[data-theme='dark'] .intro .mono { color: #aab2c0; }
+[data-theme='dark'] .btn--dark { background: #dfe9e1; border-color: #dfe9e1; color: #263142; }
+[data-theme='dark'] .btn--dark img { filter: invert(1) brightness(0.3); }
+[data-theme='dark'] .btn--outline { border-color: rgba(255, 255, 255, 0.3); color: #fff; }
+[data-theme='dark'] .btn--outline img { filter: invert(1); }
+[data-theme='dark'] .toolkit .mono { color: #aab2c0; }
+[data-theme='dark'] .toolkit__tools { color: #e5daea; }
+[data-theme='dark'] .toolkit__links { color: #dfe9e1; }
