@@ -330,16 +330,6 @@ h2 {
   line-height: 18px;
   color: var(--ink);
 }
-.toolkit__links {
-  margin-left: auto;
-  display: flex;
-  gap: 20px;
-  font-weight: 500;
-  font-size: 15px;
-  line-height: 22.5px;
-  letter-spacing: -0.3px;
-  color: var(--accent);
-}
 
 @media (max-width: 1100px) {
   .page {
@@ -368,10 +358,6 @@ h2 {
     flex-wrap: wrap;
     gap: 8px 12px;
     border-radius: 24px;
-  }
-  .toolkit__links {
-    margin-left: 0;
-    width: 100%;
   }
 }
 
@@ -419,9 +405,36 @@ h2 {
 [data-theme='dark'] .toolkit .mono { color: #aab2c0; }
 [data-theme='dark'] .toolkit { border-color: rgba(229, 218, 234, 0.18); }
 [data-theme='dark'] .toolkit__tools li { background: rgba(255, 255, 255, 0.08); color: #e5daea; }
-[data-theme='dark'] .toolkit__links { color: #dfe9e1; }
 
 .intro__meta .mono {
   font-size: 14px;
   line-height: 20px;
+}
+
+.experience__links {
+  position: absolute;
+  left: 28px;
+  bottom: 28px;
+  display: flex;
+  gap: 8px;
+}
+.experience__links a {
+  padding: 8px 14px;
+  border: 1px solid rgba(116, 61, 100, 0.25);
+  border-radius: 999px;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 14px;
+  letter-spacing: -0.3px;
+  color: var(--accent);
+  transition: background 0.15s;
+}
+.experience__links a:hover {
+  background: rgba(116, 61, 100, 0.08);
+}
+@media (max-width: 1100px) {
+  .experience__links {
+    position: static;
+    margin-top: 20px;
+  }
 }
