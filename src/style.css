@@ -192,7 +192,7 @@ h2 {
   color: var(--ink);
 }
 .intro__title span {
-  color: inherit;
+  color: var(--sage);
 }
 .intro__text {
   margin-top: 28px;
