@@ -405,6 +405,12 @@ h2 {
 [data-theme='dark'] .toolkit .mono { color: #aab2c0; }
 [data-theme='dark'] .toolkit { border-color: rgba(229, 218, 234, 0.18); }
 [data-theme='dark'] .toolkit__tools li { background: rgba(255, 255, 255, 0.08); color: #e5daea; }
+[data-theme='dark'] .card { background: #2f3b4e; color: #fff; }
+[data-theme='dark'] .card__text { color: #c9cfda; }
+[data-theme='dark'] .card .mono--ink { color: #aab2c0; }
+[data-theme='dark'] .status__label { background: rgba(255, 255, 255, 0.08); color: #9fd4ad; }
+[data-theme='dark'] .experience__links a { border-color: rgba(255, 255, 255, 0.25); color: #fff; }
+[data-theme='dark'] .experience__links a:hover { background: rgba(255, 255, 255, 0.08); }
 
 .intro__meta .mono {
   font-size: 14px;
