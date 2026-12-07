@@ -19,7 +19,7 @@ export const translations = {
     role: 'UX/UI & Brand Designer · DENMARK · UKRAINE',
     title: 'I make complex<br />products look<br /><span>clear and sell.</span>',
     intro:
-      'I work across product UX/UI, brand, and campaigns, taking ideas from research and wireframes to finished, shipped work. For over a decade I’ve partnered with Product, Development, and QA teams in gaming, technology, and SaaS, combining clear design systems with an eye for business results.',
+      "I work across a wide range of UX/UI design and visual communication projects, translating business requirements into intuitive user experiences and scalable design solutions. I've collaborated closely with Product, Development and QA teams to deliver end-to-end design solutions from initial concepts and user flows to high-fidelity prototypes and final implementation.",
     statusLabel: 'Available now',
     statusTitle: 'Open to<br />new projects',
     statusText: 'Freelance projects or full-time, remote: UX/UI, marketing design, landing pages and ad creatives.',
@@ -45,7 +45,7 @@ export const translations = {
     role: 'UX/UI- og brand-designer · DANMARK · UKRAINE',
     title: 'Jeg gør komplekse<br />produkter tydelige<br /><span>og salgsklare.</span>',
     intro:
-      'Jeg arbejder med produkt-UX/UI, brand og kampagner og fører idéer fra research og wireframes til færdigt, leveret resultat. I over ti år har jeg samarbejdet med produkt-, udviklings- og QA-teams inden for gaming, teknologi og SaaS og kombinerer tydelige designsystemer med blik for forretningsresultater.',
+      'Jeg arbejder med en bred vifte af projekter inden for UX/UI-design og visuel kommunikation, hvor jeg omsætter forretningskrav til intuitive brugeroplevelser og skalerbare designløsninger. Jeg har samarbejdet tæt med produkt-, udviklings- og QA-teams om at levere designløsninger hele vejen fra de første koncepter og brugerflows til high-fidelity-prototyper og endelig implementering.',
     statusLabel: 'Ledig nu',
     statusTitle: 'Åben for<br />nye projekter',
     statusText: 'Freelanceprojekter eller fuldtid, remote: UX/UI, marketingdesign, landingssider og reklamekreativer.',
@@ -71,7 +71,7 @@ export const translations = {
     role: 'UX/UI- та бренд-дизайнерка · ДАНІЯ · УКРАЇНА',
     title: 'Роблю складні<br />продукти чіткими<br /><span>й затребуваними.</span>',
     intro:
-      'Працюю з UX/UI продуктів, брендом і кампаніями: веду ідеї від дослідження та вайрфреймів до готового, запущеного результату. Понад десять років співпрацюю з командами Product, розробки та QA в ігровій індустрії, технологіях і SaaS, поєднуючи зрозумілі дизайн-системи з орієнтацією на бізнес-результат.',
+      'Працюю з широким спектром проєктів з UX/UI-дизайну та візуальних комунікацій, перетворюючи бізнес-вимоги на інтуїтивний користувацький досвід і масштабовані дизайн-рішення. Тісно співпрацювала з командами Product, розробки та QA, створюючи дизайн-рішення повного циклу: від перших концепцій і користувацьких флоу до hi-fi прототипів і фінальної реалізації.',
     statusLabel: 'Доступна зараз',
     statusTitle: 'Відкрита до<br />нових проєктів',
     statusText: 'Фріланс-проєкти або фултайм, віддалено: UX/UI, маркетинговий дизайн, лендинги та рекламні креативи.',
